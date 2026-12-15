@@ -27,3 +27,5 @@ This project performs molecular docking of natural compounds against the BCL-2 p
 - Docking scores
 - Interaction analysis
 - Drug-likeness properties
+
+[![Architecture diagram of abeeraiftikhar/bcl2-natural-compounds-docking](https://gitdiagram.com/abeeraiftikhar/bcl2-natural-compounds-docking/diagram.png)](https://gitdiagram.com/abeeraiftikhar/bcl2-natural-compounds-docking?utm_source=readme&utm_medium=picture)
